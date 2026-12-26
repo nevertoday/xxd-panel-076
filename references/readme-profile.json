@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 076｜Macaron Crayon: reinterprets the key subject, pose and story of a photo as a rough dark-crayon sketch with Eastern-style whitespace — charcoal- and coloured-pencil-like lines that break, repeat and shift, with accurate proportion, direction and pose — plus a few matte gouache or acrylic patches showing paper tooth, waxy drag and bare paper, in bright, clear macaron colours drawn from the warmest, liveliest hints in the photo such as apricot, peach, coral, butter yellow, mint and sky blue; the subject sits in one area, at least about 45% of the image is one continuous calm blank, and small typewriter-style notes follow the subject's movement or the edge of the blank. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-076 or asks for crayon travel sketch, macaron-colour crayon or warm humanist travel-journal illustration from a photo.",
-  "short_description": "马卡龙蜡笔：用粗粝深色蜡笔和明亮马卡龙色块，把照片画成留白宽阔的人文旅行记忆",
+  "short_description": "浅彩蜡笔块·叠线找形·诗集书衣：用粗粝深色蜡笔和明亮马卡龙色块，把照片画成留白宽阔的人文旅行记忆",
   "zh-CN": {
-    "name": "马卡龙蜡笔",
+    "name": "浅彩蜡笔块·叠线找形·诗集书衣",
+    "old_name": "马卡龙蜡笔",
+    "open": "深色粗蜡笔一遍遍叠线描边，画面反倒亮得轻快：明亮的彩蜡笔大笔扫开色块，边角还敲着几行打字机小字。",
+    "points": [
+      {
+        "title": "大字靠边，整张脸露出来",
+        "text": "持剑礼服女子那张，原图白色英文大字直接横在脸上，把人挡得零碎。成品把大字收成三小块打字机英文，挪到左右白边；字母让开后，人脸和长剑不再被切开，整张脸完完整整露出来。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "露着纸白，照样认出玻璃",
+        "text": "黑底玻璃菊那张，原图靠黑底衬出亮边。落到米白纸上，粗黑蜡笔只勾瓣边、把花心涂密，外围扫浅蓝淡紫，瓣身大片露着纸白；花心最密先抓人眼，中空留白又让人认得出是透明玻璃。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "秘诀是「浅色提亮，深线压稳」：先删掉暗底，只提亮色铺色块，再拿叠画深线把形状压实。挪去画雨夜面馆也一样，抽空黑夜，用暖黄灯影铺色，深线勾屋檐，换水彩或版画都管用。",
+    "trick_prompt": "抽空背景，留大片纹理米白纸面；主体用粗粝深色蜡笔叠线勾形、留纸齿断线，周围斜扫高明度浅彩干擦色块，边缘散排小型打字机短注。",
+    "when": "树荫下的花束、黑底玻璃器皿、光线发闷的油画和肖像，或者带大字的旧海报。",
     "tagline": "用粗粝的深色蜡笔和明亮的马卡龙色块，把照片画成一段有人情味的旅行记忆。",
     "look": "主体用深色蜡笔、炭笔和彩铅般的粗线重新寻找形体，轮廓会断、会重复、会偏移，局部用短排线和擦蹭压出重量，但比例、方向和姿态是准的。少量哑光水粉或丙烯色块露着纸齿和蜡质摩擦，颜色取自照片里最温暖鲜活的线索，调成奶油杏、蜜桃粉、珊瑚橙、黄油黄、薄荷青、晴空蓝这类清透不甜腻的马卡龙色。主体集中在一处，至少约一半画面是一整块安静的留白，可以读作天空、水面或地面。小号打字机字沿着动势或留白边缘排开，像旅途中的观察笔记。",
     "traits": [

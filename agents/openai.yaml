@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-076"
-  short_description: "马卡龙蜡笔：用粗粝深色蜡笔和明亮马卡龙色块，把照片画成留白宽阔的人文旅行记忆"
+  short_description: "浅彩蜡笔块·叠线找形·诗集书衣：用粗粝深色蜡笔和明亮马卡龙色块，把照片画成留白宽阔的人文旅行记忆"
   default_prompt: "Use $xxd-panel-076 to turn my photo into Macaron Crayon artwork."
 
 policy:
