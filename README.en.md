@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 076｜Macaron Crayon
+# XXD Panel 076｜Light Crayon Blocks · Layered Lines · Poetry Book Jacket
 
 **Draws your photo as a warm travel memory in rough dark crayon and bright macaron colour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Thick dark crayon builds the outlines in repeated, layered lines, yet the picture feels bright and airy. Sweeping strokes of bright crayon lay down broad colour blocks, and a few lines of small typewriter lettering sit along the edges and corners.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Big type gives way to show the face"><br><strong>Big type gives way to show the face</strong><br>In the picture of the figure in a gown holding a sword, the original puts large white letters right across the face, breaking up the figure. The finished piece replaces the big letters with three small blocks of typewriter lettering in the left and right white margins. Once those big letters are out of the way, nothing cuts across the face or the long sword, and the whole face is completely in view.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Exposed paper still reads as glass"><br><strong>Exposed paper still reads as glass</strong><br>In the picture of the glass chrysanthemum on a black background, the original relies on all that black to make the bright edges stand out. On off-white paper, thick black crayon only traces the petal edges and fills the centre densely, while pale blue and soft lavender sweep around the outside and large stretches of the petals stay as exposed paper. The dense centre grabs your eye first, and the blank space left inside the petals lets you read the flower straight away as clear glass.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The trick is “lift with light colour, anchor with dark lines”. Strip away the dark background first, pull out only light hues for the colour blocks, and then lock the shapes in with layered dark lines. It works on a rainy-night noodle shop too: drop the black night, sweep in warm yellow lamplight for the colour blocks, and trace the eaves with dark lines. You can swap the crayon for watercolour or printmaking and it still holds up.
+
+Copy this line:
+
+> Clear away the background, leaving a large area of textured off-white paper. Sketch the subject's form with rough dark crayon in layered lines, keeping visible paper tooth and broken lines. Sweep high-key, light, dry-rubbed colour blocks diagonally around it, and scatter small typewriter marginal notes along the edges.
+
+**When to use it:** Bouquets in tree shade, glassware on dark backgrounds, oil paintings and portraits with dull lighting, or old posters with oversized lettering.
+
+**Formerly:** Macaron Crayon<br>**Keywords:** Rough dark crayon · Charcoal and coloured pencil · Matte gouache · Bright macaron colour · 45% continuous whitespace · Typewriter field notes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 076 prompt.
 
-- **What it looks like:** The subject is searched out again in rough dark crayon, charcoal and coloured-pencil-like lines that break, repeat and drift, with short hatching and smudges for weight, while proportion, direction and pose stay accurate. A few matte gouache or acrylic patches show paper tooth and waxy drag, in colours taken from the warmest, liveliest hints in the photo and turned into clear, not-too-sweet macaron tones such as cream apricot, peach pink, coral, butter yellow, mint and sky blue. The subject gathers in one area, and roughly half the image is one calm, unbroken blank that reads as sky, water or ground. Small typewriter notes follow the movement or the edge of the blank, like observations jotted on a trip.
-- **Keywords:** Rough dark crayon · Charcoal and coloured pencil · Matte gouache · Bright macaron colour · 45% continuous whitespace · Typewriter field notes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

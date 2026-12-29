@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 076｜Macaron Crayon: reinterprets the key subject, pose and story of a photo as a rough dark-crayon sketch with Eastern-style whitespace — charcoal- and coloured-pencil-like lines that break, repeat and shift, with accurate proportion, direction and pose — plus a few matte gouache or acrylic patches showing paper tooth, waxy drag and bare paper, in bright, clear macaron colours drawn from the warmest, liveliest hints in the photo such as apricot, peach, coral, butter yellow, mint and sky blue; the subject sits in one area, at least about 45% of the image is one continuous calm blank, and small typewriter-style notes follow the subject's movement or the edge of the blank. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-076 or asks for crayon travel sketch, macaron-colour crayon or warm humanist travel-journal illustration from a photo.",
+  "skill_description": "XXD Panel 076｜Light Crayon Blocks: reinterprets the key subject, pose and story of a photo as a rough dark-crayon sketch with Eastern-style whitespace — charcoal- and coloured-pencil-like lines that break, repeat and shift, with accurate proportion, direction and pose — plus a few matte gouache or acrylic patches showing paper tooth, waxy drag and bare paper, in bright, clear macaron colours drawn from the warmest, liveliest hints in the photo such as apricot, peach, coral, butter yellow, mint and sky blue; the subject sits in one area, at least about 45% of the image is one continuous calm blank, and small typewriter-style notes follow the subject's movement or the edge of the blank. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-076 or asks for crayon travel sketch, macaron-colour crayon or warm humanist travel-journal illustration from a photo.",
   "short_description": "浅彩蜡笔块·叠线找形·诗集书衣：用粗粝深色蜡笔和明亮马卡龙色块，把照片画成留白宽阔的人文旅行记忆",
   "zh-CN": {
     "name": "浅彩蜡笔块·叠线找形·诗集书衣",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Macaron Crayon",
+    "name": "Light Crayon Blocks · Layered Lines · Poetry Book Jacket",
+    "old_name": "Macaron Crayon",
+    "open": "Thick dark crayon builds the outlines in repeated, layered lines, yet the picture feels bright and airy. Sweeping strokes of bright crayon lay down broad colour blocks, and a few lines of small typewriter lettering sit along the edges and corners.",
+    "points": [
+      {
+        "title": "Big type gives way to show the face",
+        "text": "In the picture of the figure in a gown holding a sword, the original puts large white letters right across the face, breaking up the figure. The finished piece replaces the big letters with three small blocks of typewriter lettering in the left and right white margins. Once those big letters are out of the way, nothing cuts across the face or the long sword, and the whole face is completely in view.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Exposed paper still reads as glass",
+        "text": "In the picture of the glass chrysanthemum on a black background, the original relies on all that black to make the bright edges stand out. On off-white paper, thick black crayon only traces the petal edges and fills the centre densely, while pale blue and soft lavender sweep around the outside and large stretches of the petals stay as exposed paper. The dense centre grabs your eye first, and the blank space left inside the petals lets you read the flower straight away as clear glass.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "The trick is “lift with light colour, anchor with dark lines”. Strip away the dark background first, pull out only light hues for the colour blocks, and then lock the shapes in with layered dark lines. It works on a rainy-night noodle shop too: drop the black night, sweep in warm yellow lamplight for the colour blocks, and trace the eaves with dark lines. You can swap the crayon for watercolour or printmaking and it still holds up.",
+    "trick_prompt": "Clear away the background, leaving a large area of textured off-white paper. Sketch the subject's form with rough dark crayon in layered lines, keeping visible paper tooth and broken lines. Sweep high-key, light, dry-rubbed colour blocks diagonally around it, and scatter small typewriter marginal notes along the edges.",
+    "when": "Bouquets in tree shade, glassware on dark backgrounds, oil paintings and portraits with dull lighting, or old posters with oversized lettering.",
     "tagline": "Draws your photo as a warm travel memory in rough dark crayon and bright macaron colour.",
     "look": "The subject is searched out again in rough dark crayon, charcoal and coloured-pencil-like lines that break, repeat and drift, with short hatching and smudges for weight, while proportion, direction and pose stay accurate. A few matte gouache or acrylic patches show paper tooth and waxy drag, in colours taken from the warmest, liveliest hints in the photo and turned into clear, not-too-sweet macaron tones such as cream apricot, peach pink, coral, butter yellow, mint and sky blue. The subject gathers in one area, and roughly half the image is one calm, unbroken blank that reads as sky, water or ground. Small typewriter notes follow the movement or the edge of the blank, like observations jotted on a trip.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "マカロンクレヨン",
-    "tagline": "写真を、粗い濃色クレヨンと明るいマカロン色で、人の温もりがある旅の記憶に描きます。",
+    "name": "明るいクレヨンの色面・重ね線のスケッチ・詩集のカバー",
+    "old_name": "マカロンクレヨン",
+    "open": "濃い色の太いクレヨンで何度も重ね線を引いているのに、画面はかえって軽やかに明るく見えます。明るい色のクレヨンで大きく色面を塗り広げ、隅にはタイプライター書体の小さな文字を数行添えています。",
+    "points": [
+      {
+        "title": "大きな文字を端に寄せ、顔が丸ごと見える",
+        "text": "剣を持つドレス姿の人の1枚です。元画像では白い大きな英字が顔を横切り、人物があちこち遮られています。仕上がりでは、大きな文字をタイプライター書体の小さな英文3ブロックにまとめ、左右の余白へ移しました。文字がどいたことで顔と長い剣が分断されず、顔全体が欠けることなく見えています。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "紙の白さを残しても、ガラスと分かる",
+        "text": "黒い背景にガラスの菊を写した1枚です。元画像は黒背景によって、花びらの明るい縁を際立たせています。生成りの紙に移した仕上がりでは、太い黒のクレヨンで花びらの縁だけをなぞって中心をぎっしり塗り込み、外側に淡い水色と薄紫をさっと塗り広げて、花びらの中は大きく紙のまま残しています。一番描き込まれた中心がまず目を引き、花びらの内側に残した余白のおかげで透明なガラスだとすぐ分かります。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "コツは「明るい色でトーンを上げ、濃い線で締める」ことです。まず暗い背景を抜いて、明るい色だけを拾って色面を置き、その上から濃い色の重ね線で形を引き締めます。雨の夜の麺屋を描くときも同じで、暗闇を抜いて温かい黄色の灯りで色面を作り、濃い線で軒先の輪郭を引けば、水彩や版画に替えても効きます。",
+    "trick_prompt": "背景を抜き、紙目のある生成りの紙を広く残す。主体は粗い濃色クレヨンの重ね線で輪郭を取り、紙目でかすれた途切れ線を残す。周囲には高明度の淡い色で、かすれ塗りの色面を斜めにさっと塗り広げ、端にはタイプライター書体の小さな短い注記を散らす。",
+    "when": "木陰の花束、黒背景のガラス器、光が重くこもった油絵や肖像画、大きな文字の入った古いポスター。",
+    "tagline": "粗い濃色クレヨンと明るいマカロンカラーの色面で、写真を人の温もりのある旅の記憶へと描き替えます。",
     "look": "主役は濃色クレヨン、木炭、色鉛筆のような粗い線で形を探り直します。輪郭は途切れ、重なり、ずれ、短いハッチングやこすりで重みを出しますが、比率、向き、姿勢は正確です。少しだけ置くマットな不透明水彩やアクリルの色面には紙の目やクレヨンのかすれが見え、色は写真のいちばん温かく生き生きした手がかりから取って、クリームアプリコット、ピーチピンク、コーラル、バターイエロー、ミント、晴れた空の青など、澄んで甘すぎないマカロン色にします。主役は一か所にまとまり、画面のおよそ半分は空や水面、地面にも見える一続きの静かな余白です。小さなタイプライター文字が動きや余白の縁に沿って並び、旅先の観察メモのようです。",
     "traits": [
       "粗い濃色クレヨン",
       "木炭と色鉛筆",
-      "マットな不透明水彩",
-      "明るいマカロン色",
-      "45%の連続した余白",
-      "タイプライターの観察メモ"
+      "マットなガッシュ",
+      "明るいマカロンカラー",
+      "45%のひと続きの余白",
+      "タイプライター書体の観察メモ"
     ],
     "good": [
       "日差しの中の旅の写真：地中海の白い家、海辺の町、花の壁がある街角",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "마카롱 크레용",
-    "tagline": "사진을 거친 짙은 크레용과 밝은 마카롱 색으로 사람 냄새 나는 여행의 기억으로 그립니다.",
+    "name": "밝은 크레용 색면 · 겹선 드로잉 · 시집 겉표지",
+    "old_name": "마카롱 크레용",
+    "open": "짙고 굵은 크레용으로 겹선을 여러 번 쌓아 윤곽을 잡았는데도 그림은 오히려 환하고 가벼워요. 밝은 크레용 색면을 큼직하게 쓸어 넣고, 가장자리에는 작은 타자기 서체로 짧은 글 몇 줄을 찍어 두었어요.",
+    "points": [
+      {
+        "title": "큰 글씨는 옆으로, 얼굴은 온전히",
+        "text": "검을 든 드레스 차림의 인물이 나온 장면이에요. 원본에서는 커다란 흰색 영문 글씨가 머리 가장자리와 몸, 검 위를 가로질러 인물을 조각내듯 가리고 있었어요. 완성 그림에서는 큰 글씨 대신 작은 타자기 서체 영문 세 덩어리를 좌우 흰 여백에 놓았어요. 글씨가 비켜나니 얼굴과 긴 검이 잘리지 않고, 얼굴 전체가 온전히 드러나요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "종이 그대로 남겨도 유리로 보여요",
+        "text": "검은 배경 위 유리 국화 사진이에요. 원본 사진은 까만 배경 덕분에 꽃잎의 밝은 테두리가 도드라졌어요. 완성 그림에서는 미색 종이 위에 굵은 검은 크레용으로 꽃잎 테두리만 그리고 꽃 가운데를 빽빽하게 채운 뒤, 바깥쪽에 연한 파랑과 연보라 색면을 쓸어 넣었어요. 꽃잎 안쪽은 종이 바탕을 넓게 남겼는데, 가장 빽빽한 꽃 가운데가 먼저 시선을 잡고 속을 비워 둔 덕분에 투명한 유리라는 것도 바로 알 수 있어요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "비결은 '밝은 색으로 환하게, 짙은 선으로 단단하게'예요. 먼저 어두운 배경을 덜어 내고 밝은 색만 골라 색면을 깐 뒤, 짙은 겹선으로 형태를 단단하게 잡아 줘요. 비 오는 밤 국숫집을 그릴 때도 마찬가지예요. 깜깜한 밤을 비우고 따뜻한 노란 불빛으로 색면을 깐 다음 짙은 선으로 처마를 그리면 되는데, 수채화나 판화로 바꿔도 잘 통해요.",
+    "trick_prompt": "배경을 비우고 질감 있는 미색 종이 여백을 넓게 남김. 피사체는 거친 짙은 크레용 겹선으로 윤곽을 그리되 종이 결이 드러나는 끊긴 선을 살림. 주변에는 고명도의 밝은 색으로 드라이 터치 색면을 비스듬히 쓸어 넣고, 가장자리에 작은 타자기 서체의 짧은 주석을 흩어 배치함.",
+    "when": "나무 그늘 아래 꽃다발, 검은 배경의 유리 기물, 빛이 칙칙한 유화와 초상화, 큰 글씨가 들어간 옛 포스터에 잘 어울려요.",
+    "tagline": "거칠고 짙은 색 크레용과 밝은 마카롱 색면으로 사진을 정겨운 여행 기억처럼 그립니다.",
     "look": "주인공은 짙은 크레용, 목탄, 색연필 같은 거친 선으로 형태를 다시 더듬어 그립니다. 윤곽은 끊기고 겹치고 어긋나며, 짧은 해칭과 문지름으로 무게를 주지만 비율, 방향, 자세는 정확합니다. 조금만 들어가는 무광 과슈나 아크릴 색면에는 종이 결과 크레용의 긁힘이 보이고, 색은 사진에서 가장 따뜻하고 생기 있는 단서를 골라 크림 살구, 복숭아 핑크, 코랄, 버터 옐로, 민트, 맑은 하늘색처럼 맑고 지나치게 달지 않은 마카롱 색으로 만듭니다. 주인공은 한곳에 모이고, 화면의 대략 절반은 하늘이나 수면, 땅으로도 읽히는 이어진 조용한 여백입니다. 작은 타자기 글씨가 움직임이나 여백 가장자리를 따라 놓여 여행 중 적은 관찰 메모 같습니다.",
     "traits": [
-      "거친 짙은 크레용",
+      "거칠고 짙은 색 크레용",
       "목탄과 색연필",
-      "무광 과슈",
+      "매트 과슈",
       "밝은 마카롱 색",
-      "45% 이어진 여백",
-      "타자기 관찰 메모"
+      "이어진 여백 45%",
+      "타자기 서체 관찰 메모"
     ],
     "good": [
       "햇살 아래 여행 사진: 지중해의 하얀 집, 바닷가 마을, 꽃담 아래 골목",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "أقلام شمعية بألوان الماكارون",
-    "tagline": "يرسم صورتك ذكرى سفر دافئة بقلم شمعي داكن خشن وألوان ماكرون مشرقة.",
+    "name": "كتل ألوان شمعية فاتحة · خطوط متراكبة · غلاف ديوان شعر",
+    "old_name": "أقلام شمعية بألوان الماكارون",
+    "open": "تعيد أقلام شمعية داكنة وعريضة رسم الشكل بخطوط متراكبة مرة بعد أخرى، لكن الصورة تبدو مشرقة وخفيفة. تفرد أقلام شمعية فاتحة كتل لون بضربات واسعة، وتستقر في الزوايا بضعة أسطر صغيرة بخط الآلة الكاتبة.",
+    "points": [
+      {
+        "title": "الكلمات على الهامش، والوجه كامل",
+        "text": "في صورة الشخص الذي يرتدي لباساً احتفالياً ويحمل سيفاً، تعترض كلمات إنجليزية بيضاء بحجم كبير الوجه في الأصل، وتحجب الشخص فتقطّع صورته. وضع الرسم بدلاً منها ثلاث كتل صغيرة من النص الإنجليزي بخط الآلة الكاتبة على الهامشين الأبيضين في اليسار واليمين. حين ابتعدت الكلمات، لم يعد الوجه ولا السيف الطويل مقسومين، فظهر الوجه كاملاً.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "يظهر بياض الورق، ويبقى الزجاج واضحاً",
+        "text": "في صورة زهرة الأقحوان الزجاجية على خلفية سوداء، تعتمد الصورة الأصلية على السواد لإبراز الحواف اللامعة. على ورق أبيض مائل إلى البيج، يرسم قلم شمعي أسود عريض حواف البتلات فقط ويملأ قلب الزهرة بكثافة، وتُضاف مسحات من أزرق فاتح وبنفسجي خفيف حول الزهرة، بينما تبقى مساحات واسعة من البتلات مكشوفة لتُظهر بياض الورق. يجذب قلب الزهرة الكثيف العين أولاً، ويكفي الفراغ الأبيض داخل البتلات لتعرف أنها زجاج شفاف.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "الحيلة هي «تفتيح الكتل، وتثبيت الشكل بالخط الداكن»: احذف الخلفية الداكنة أولاً، واستخرج الألوان الفاتحة فقط لتوزيع كتل اللون، ثم ثبّت الشكل بخطوط متراكبة داكنة. يمكنك نقل الفكرة نفسها إلى مطعم نودلز في ليلة ماطرة: أزل العتمة، وافرد كتل لون بضوء المصابيح الأصفر الدافئ، وحدّد حواف السقف بخطوط داكنة، وهي تنجح بالألوان المائية أو بالطباعة الفنية أيضاً.",
+    "trick_prompt": "أزل الخلفية واترك مساحة واسعة من ورق أبيض مائل إلى البيج بملمس ظاهر؛ حدّد العنصر الرئيسي بقلم شمعي داكن خشن وبخطوط متراكبة مع إبقاء خشونة سطح الورق واضحة في الخطوط المتقطعة؛ أضِف حوله كتل ألوان شمعية فاتحة عالية السطوع بضربات مائلة بأسلوب الفرك الجاف، ووزّع على الحواف ملاحظات قصيرة صغيرة بخط الآلة الكاتبة.",
+    "when": "باقات الزهور تحت ظل الشجر، والأواني الزجاجية على خلفية سوداء، واللوحات الزيتية والبورتريهات ذات الإضاءة الخافتة، أو الملصقات القديمة التي تحمل كلمات بحجم كبير.",
+    "tagline": "يحوّل الصورة إلى ذكرى سفر دافئة بقلم شمعي داكن خشن وكتل من ألوان الماكارون المشرقة.",
     "look": "يُعاد تلمّس شكل العنصر بخطوط خشنة من القلم الشمعي الداكن والفحم وأقلام التلوين، تنقطع وتتكرر وتنزاح، مع تظليل قصير ومسحات تضفي الثقل، بينما تبقى النسب والاتجاه والوضعية دقيقة. وتظهر في بقع قليلة من الغواش أو الأكريليك المطفأ حبيبات الورق وأثر الشمع، بألوان مأخوذة من أدفأ وأحيا الإشارات في الصورة، محوّلة إلى درجات ماكرون صافية غير مفرطة الحلاوة كالمشمشي الكريمي والوردي الخوخي والمرجاني والأصفر الزبدي والنعناعي وأزرق السماء. يتجمّع العنصر في منطقة واحدة، ويبقى نحو نصف الصورة فراغاً هادئاً متصلاً يُقرأ سماءً أو ماءً أو أرضاً. وتمتد ملاحظات صغيرة بحرف الآلة الكاتبة مع الحركة أو على حافة الفراغ، كمشاهدات دُوّنت في رحلة.",
     "traits": [
       "قلم شمعي داكن خشن",
-      "فحم وأقلام ملوّنة",
+      "فحم وأقلام تلوين خشبية",
       "غواش مطفأ",
-      "ألوان ماكرون مشرقة",
-      "فراغ متصل بنسبة 45%",
-      "ملاحظات ميدانية بالآلة الكاتبة"
+      "ألوان الماكارون المشرقة",
+      "فراغ أبيض متصل بنسبة 45%",
+      "ملاحظات ومشاهدات بخط الآلة الكاتبة"
     ],
     "good": [
       "صور سفر مشمسة: بيوت متوسطية بيضاء، بلدة ساحلية، ناصية شارع تحت جدار من الزهور",
